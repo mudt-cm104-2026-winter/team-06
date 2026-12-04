@@ -66,3 +66,4 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 - 2026-11-17: Claude Code (ahmtekn0), used to review PR #32 and write the one-click suggestions, checked by reading the final README and CHANGELOG
 - 2026-11-17: Claude Code (ahmtekn0), used to close the epics, check every item of the checklist and set the tag stage-1, checked on github.com
 - 2026-11-17: Claude Code (ahmtekn0), used to add these missing entries (PR #34) and move the tag stage-1 to the new main, checked on github.com
+- 2026-12-04: Claude (azra-sarac), used for step-by-step guidance and a first version of the Dockerfile, checked by building the image and opening the page on port 8080
