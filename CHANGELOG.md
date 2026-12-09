@@ -7,6 +7,7 @@ Example:
 -->
 
 ## Unreleased
+- Docker skips files the image does not need (#42)
 - Docs explain the container, README shows how to run it with Docker (#41)
 - The app runs in a container, built from a Dockerfile (#40)
 - Use of AI lists the last missing entries (#34)

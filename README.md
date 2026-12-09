@@ -88,4 +88,6 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 - 2026-11-17: Claude Code (ahmtekn0), used to close the epics, check every item of the checklist and set the tag stage-1, checked on github.com
 - 2026-11-17: Claude Code (ahmtekn0), used to add these missing entries (PR #34) and move the tag stage-1 to the new main, checked on github.com
 - 2026-12-04: Claude (azra-sarac), used for step-by-step guidance and a first version of the Dockerfile, checked by building the image and opening the page on port 8080
+- 2026-12-08: Claude Code (ahmtekn0), used to build the image for amd64 and arm64 and push it as ahmtekn0/team-06:v1, checked by pulling it from Docker Hub and running both versions
+- 2026-12-09: Claude Code (ahmtekn0), used to review PR #41, write the line comments and add .dockerignore (#42), checked by reading the rendered docs on GitHub and building the image myself
 - 2026-12-08: Claude (v-johns), used to explain the Dockerfile, draft docs/container.md and the Docker part of "How to run it" (#39), checked by reading every line and running the docker run command from the README myself. 
