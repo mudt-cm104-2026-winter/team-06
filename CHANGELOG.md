@@ -7,6 +7,7 @@ Example:
 -->
 
 ## Unreleased
+- Docs explain the container, README shows how to run it with Docker (#41)
 - The app runs in a container, built from a Dockerfile (#40)
 - Use of AI lists the last missing entries (#34)
 - Use of AI lists everyone's entries with usernames (#32)
