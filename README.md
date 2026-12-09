@@ -6,6 +6,27 @@ Movie Ratings is a small web app for our study group. You enter a movie title, a
 
 ## How to run it
 
+### With Docker
+
+You need Docker Desktop running.
+
+```bash
+docker run -d --name things -p 8080:8000 ahmtekn0/team-06:v1
+```
+
+Then open http://localhost:8080 in your browser. Stop and remove it with:
+
+```bash
+docker stop things
+docker rm things
+```
+
+Or build the image yourself from this repo: `docker build -t things:dev .` and run it with `docker run -d --name things -p 8080:8000 things:dev`.
+
+Why the app runs in a container and what each Dockerfile line does: [docs/container.md](docs/container.md)
+
+### Without Docker
+
 You need Python 3.10 or newer.
 
 ```bash
@@ -69,3 +90,4 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 - 2026-12-04: Claude (azra-sarac), used for step-by-step guidance and a first version of the Dockerfile, checked by building the image and opening the page on port 8080
 - 2026-12-08: Claude Code (ahmtekn0), used to build the image for amd64 and arm64 and push it as ahmtekn0/team-06:v1, checked by pulling it from Docker Hub and running both versions
 - 2026-12-09: Claude Code (ahmtekn0), used to review PR #41, write the line comments and add .dockerignore (#42), checked by reading the rendered docs on GitHub and building the image myself
+- 2026-12-08: Claude (v-johns), used to explain the Dockerfile, draft docs/container.md and the Docker part of "How to run it" (#39), checked by reading every line and running the docker run command from the README myself. 
