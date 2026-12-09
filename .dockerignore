@@ -1,0 +1,9 @@
+# Files Docker does not need to build the image.
+.git
+.github
+.venv
+venv
+__pycache__
+*.pyc
+.env
+docs
