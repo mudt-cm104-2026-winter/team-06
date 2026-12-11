@@ -7,6 +7,7 @@ Example:
 -->
 
 ## Unreleased
+- The app starts after the database and restarts if it crashes (#48)
 - Docs show the architecture of our stack with a sketch (#46)
 - Docker skips files the image does not need (#42)
 - Docs explain the container, README shows how to run it with Docker (#41)

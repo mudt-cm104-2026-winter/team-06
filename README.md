@@ -91,3 +91,5 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 - 2026-12-08: Claude Code (ahmtekn0), used to build the image for amd64 and arm64 and push it as ahmtekn0/team-06:v1, checked by pulling it from Docker Hub and running both versions
 - 2026-12-09: Claude Code (ahmtekn0), used to review PR #41, write the line comments and add .dockerignore (#42), checked by reading the rendered docs on GitHub and building the image myself
 - 2026-12-08: Claude (v-johns), used to explain the Dockerfile, draft docs/container.md and the Docker part of "How to run it" (#39), checked by reading every line and running the docker run command from the README myself. 
+- 2026-12-11: Claude Code (ahmtekn0), used to test PR #45 with docker compose and write the review, checked by adding movies and running docker compose down and up
+- 2026-12-11: Claude Code (ahmtekn0), used to add depends_on and restart to compose.yaml (#47), checked by stopping the db, starting it again and watching the start order in docker compose up
