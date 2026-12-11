@@ -1,7 +1,7 @@
 services:
   app:
     build: .
-    image: azra21/team-06:stage-2
+    image: ahmtekn0/team-06:stage-2
     ports:
       - "8080:8000"
     environment:
