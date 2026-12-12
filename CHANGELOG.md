@@ -7,6 +7,7 @@ Example:
 -->
 
 ## Unreleased
+- Docs explain the services, where the data lives and where the passwords come from (#52)
 - Entries are kept in Postgres and survive docker compose down and up (#45)
 - Docs show the architecture of our stack with a sketch (#46)
 - Docker skips files the image does not need (#42)
