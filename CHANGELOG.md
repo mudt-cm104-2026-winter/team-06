@@ -7,6 +7,7 @@ Example:
 -->
 
 ## Unreleased
+- README shows the stage-2 image and how to run the app with its database (#54)
 - Docs explain the services, where the data lives and where the passwords come from (#52)
 - The app starts after the database and restarts if it crashes (#48)
 - A fresh clone starts with copy .env.example .env, and Compose stops if the password is missing (#50)
