@@ -64,7 +64,8 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 ## Sources
 - 2026-11-09: Course sheet "Team Project and Assessment 1" (v-johns), used for the checklist and our plan
 - 2026-11-09: Expert sheet C "Protect main" (v-johns), used to set up the ruleset and the pull request template
-
+- 2026-12-11: Course file `storage-postgres/storage.py` (azra-sarac), used as `app/storage.py` without changes
+- 2026-12-11: Expert sheet A "Data and a Named Volume" (azra-sarac), used for `compose.yaml` and the named volume
 ## Use of AI
 
 - 2026-11-09: Claude Code (ahmtekn0), used to plan epics and issues and to create issues #4-#14 from our plan, checked on GitHub
@@ -91,5 +92,6 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 - 2026-12-08: Claude Code (ahmtekn0), used to build the image for amd64 and arm64 and push it as ahmtekn0/team-06:v1, checked by pulling it from Docker Hub and running both versions
 - 2026-12-09: Claude Code (ahmtekn0), used to review PR #41, write the line comments and add .dockerignore (#42), checked by reading the rendered docs on GitHub and building the image myself
 - 2026-12-08: Claude (v-johns), used to explain the Dockerfile, draft docs/container.md and the Docker part of "How to run it" (#39), checked by reading every line and running the docker run command from the README myself. 
+- 2026-12-11: Claude (azra-sarac), used for step-by-step guidance on storage.py, compose.yaml and the Git and Docker commands in PR #45, checked by running the app, adding a movie, `docker compose down` and `up -d`
 - 2026-12-11: Claude Code (ahmtekn0), used to test PR #45 with docker compose and write the review, checked by adding movies and running docker compose down and up
 - 2026-12-11: Claude Code (ahmtekn0), used to add depends_on and restart to compose.yaml (#47), checked by stopping the db, starting it again and watching the start order in docker compose up
