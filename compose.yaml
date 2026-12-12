@@ -4,6 +4,9 @@ services:
     image: ahmtekn0/team-06:stage-2
     ports:
       - "8080:8000"
+    depends_on:
+      - db
+    restart: on-failure
     environment:
       DATABASE_URL: postgresql://things:${POSTGRES_PASSWORD:?set it in .env, see .env.example}@db:5432/things
 
