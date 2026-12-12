@@ -6,6 +6,13 @@ Movie Ratings is a small web app for our study group. You enter a movie title, a
 
 ## How to run it
 
+### With Docker Compose
+
+    copy .env.example .env
+    docker compose up -d
+
+Then open http://localhost:8080. On Mac/Linux use `cp` instead of `copy`. Stop it with `docker compose down` (the entries stay).
+
 ### With Docker
 
 You need Docker Desktop running.
@@ -66,6 +73,7 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 - 2026-11-09: Expert sheet C "Protect main" (v-johns), used to set up the ruleset and the pull request template
 - 2026-12-11: Course file `storage-postgres/storage.py` (azra-sarac), used as `app/storage.py` without changes
 - 2026-12-11: Expert sheet A "Data and a Named Volume" (azra-sarac), used for `compose.yaml` and the named volume
+- 2026-12-12: Expert sheet B "Configuration, .env and .env.example" (v-johns), used for .env.example, the required password and the Compose section
 ## Use of AI
 
 - 2026-11-09: Claude Code (ahmtekn0), used to plan epics and issues and to create issues #4-#14 from our plan, checked on GitHub
@@ -95,3 +103,4 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 - 2026-12-11: Claude (azra-sarac), used for step-by-step guidance on storage.py, compose.yaml and the Git and Docker commands in PR #45, checked by running the app, adding a movie, `docker compose down` and `up -d`
 - 2026-12-11: Claude Code (ahmtekn0), used to test PR #45 with docker compose and write the review, checked by adding movies and running docker compose down and up
 - 2026-12-11: Claude Code (ahmtekn0), used to add depends_on and restart to compose.yaml (#47), checked by stopping the db, starting it again and watching the start order in docker compose up
+- 2026-12-12: Claude (v-johns), used for step-by-step guidance on .env.example, the required password in compose.yaml and the Compose section of the README (#49), checked with docker compose config, by renaming .env to see the error, and by running the stack
