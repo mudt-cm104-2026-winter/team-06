@@ -13,39 +13,38 @@ Movie Ratings is a small web app for our study group. You enter a movie title, a
 
 Then open http://localhost:8080. On Mac/Linux use `cp` instead of `copy`. Stop it with `docker compose down` (the entries stay).
 
-### With Docker
+### With the image from Docker Hub
 
-You need Docker Desktop running.
-
-```bash
-docker run -d --name things -p 8080:8000 ahmtekn0/team-06:v1
-```
-
-Then open http://localhost:8080 in your browser. Stop and remove it with:
+Our image is `ahmtekn0/team-06:stage-2` (for Apple Silicon and Intel/AMD). The app needs the database, so start it with Compose instead of `docker run`:
 
 ```bash
-docker stop things
-docker rm things
+docker compose pull app
+docker compose up -d --no-build
 ```
 
-Or build the image yourself from this repo: `docker build -t things:dev .` and run it with `docker run -d --name things -p 8080:8000 things:dev`.
+Or build the image yourself from this repo: `docker compose up -d --build`.
 
 Why the app runs in a container and what each Dockerfile line does: [docs/container.md](docs/container.md)
 
 ### Without Docker
 
-You need Python 3.10 or newer.
+You need Python 3.10 or newer and a Postgres database. The easiest way to get one is a Postgres container:
+
+```bash
+docker run -d --name things-db -e POSTGRES_DB=things -e POSTGRES_USER=things -e POSTGRES_PASSWORD=change-me -p 5432:5432 postgres:17-alpine
+```
+
+Then start the app:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+export DATABASE_URL=postgresql://things:change-me@localhost:5432/things   # Windows PowerShell: $env:DATABASE_URL="postgresql://things:change-me@localhost:5432/things"
 uvicorn app.main:app --reload
 ```
 
-Then open http://127.0.0.1:8000 in your browser. Stop it with `Ctrl+C`.
-
-The entries are kept in memory: after a restart the list is empty again.
+Then open http://127.0.0.1:8000 in your browser. Stop it with `Ctrl+C`, and the database with `docker rm -f things-db`.
 
 More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 
@@ -104,3 +103,4 @@ More details for Mac and Windows: [docs/how-to-run.md](docs/how-to-run.md)
 - 2026-12-11: Claude Code (ahmtekn0), used to test PR #45 with docker compose and write the review, checked by adding movies and running docker compose down and up
 - 2026-12-11: Claude Code (ahmtekn0), used to add depends_on and restart to compose.yaml (#47), checked by stopping the db, starting it again and watching the start order in docker compose up
 - 2026-12-12: Claude (v-johns), used for step-by-step guidance on .env.example, the required password in compose.yaml and the Compose section of the README (#49), checked with docker compose config, by renaming .env to see the error, and by running the stack
+- 2026-12-12: Claude Code (ahmtekn0), used to update How to run it for the stage-2 image (#54), build the multi-arch image ahmtekn0/team-06:stage-2 and push it, checked by running the Python way against a Postgres container and pulling the image with docker compose pull

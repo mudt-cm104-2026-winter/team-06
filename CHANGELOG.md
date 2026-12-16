@@ -7,6 +7,7 @@ Example:
 -->
 
 ## Unreleased
+- README shows the stage-2 image and how to run the app with its database (#54)
 - The architecture sketch shows that .env gives the password to app and db (#56)
 - Docs explain the services, where the data lives and where the passwords come from (#52)
 - The app starts after the database and restarts if it crashes (#48)
