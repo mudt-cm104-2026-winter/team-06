@@ -40,7 +40,7 @@ Then start the app:
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-export DATABASE_URL=postgresql://things:change-me@localhost:5432/things   # Windows: set DATABASE_URL=...
+export DATABASE_URL=postgresql://things:change-me@localhost:5432/things   # Windows PowerShell: $env:DATABASE_URL="postgresql://things:change-me@localhost:5432/things"
 uvicorn app.main:app --reload
 ```
 
